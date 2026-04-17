@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=6 format=3 uid="uid://btifxiskxwubs"]
+
+[ext_resource type="Script" uid="uid://bkv1dvbk3bkej" path="res://resources/res_scripts/intent.gd" id="1_ina2g"]
+[ext_resource type="Resource" uid="uid://2j86cdndkwyx" path="res://resources/attack.tres" id="2_3fecj"]
+[ext_resource type="Script" uid="uid://1uyj33au8xl8" path="res://resources/res_scripts/enemy_data.gd" id="2_xnnrb"]
+[ext_resource type="Resource" uid="uid://bsluvq3af1v3y" path="res://resources/defend.tres" id="3_f63y5"]
+[ext_resource type="Texture2D" uid="uid://byeunal8sfj5j" path="res://img/enemy_rat.png" id="5_f63y5"]
+
+[resource]
+script = ExtResource("2_xnnrb")
+name = "Крысоид"
+sprite_texture = ExtResource("5_f63y5")
+scale = 2.0
+base_damage = 5.0
+possible_intents = Array[ExtResource("1_ina2g")]([ExtResource("2_3fecj"), ExtResource("3_f63y5")])
+metadata/_custom_type_script = "uid://1uyj33au8xl8"

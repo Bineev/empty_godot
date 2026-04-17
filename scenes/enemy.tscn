@@ -1,0 +1,88 @@
+[gd_scene load_steps=6 format=3 uid="uid://cjy655g4f67j5"]
+
+[ext_resource type="Script" uid="uid://c46mpluu4fa1u" path="res://scripts/other/enemy.gd" id="1_7p1mj"]
+[ext_resource type="StyleBox" uid="uid://c85uuv5k61xpl" path="res://styles/bar_not_fill.tres" id="2_5uy6h"]
+[ext_resource type="Script" uid="uid://bmifesdjjwfx7" path="res://scripts/other/intention_texture.gd" id="2_md0e3"]
+[ext_resource type="StyleBox" uid="uid://dvhj56spl7rhs" path="res://styles/bar_fill_purple.tres" id="3_c4w8v"]
+[ext_resource type="FontFile" uid="uid://co45erws16hd7" path="res://styles/DigitalPixelV124-Regular.otf" id="4_c4w8v"]
+
+[node name="Enemy" type="Node2D" groups=["enemies"]]
+script = ExtResource("1_7p1mj")
+
+[node name="art_sprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+
+[node name="enemy_collider" type="Area2D" parent="."]
+
+[node name="collision_enemy" type="CollisionShape2D" parent="enemy_collider"]
+unique_name_in_owner = true
+
+[node name="status_container" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="UI" type="Node2D" parent="."]
+
+[node name="health_bar" type="ProgressBar" parent="UI"]
+unique_name_in_owner = true
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/background = ExtResource("2_5uy6h")
+theme_override_styles/fill = ExtResource("3_c4w8v")
+show_percentage = false
+
+[node name="health_label" type="Label" parent="UI/health_bar"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.20392157, 0.10980392, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("4_c4w8v")
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="intention_texture" type="TextureRect" parent="UI"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(24, 24)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_right = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 3
+script = ExtResource("2_md0e3")
+
+[node name="intention_label" type="Label" parent="UI/intention_texture"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -30.0
+offset_right = 10.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.20392157, 0.10980392, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("4_c4w8v")
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1

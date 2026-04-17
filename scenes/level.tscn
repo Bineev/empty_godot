@@ -1,6 +1,42 @@
-[gd_scene load_steps=2 format=3 uid="uid://n417ulkok0xv"]
+[gd_scene load_steps=8 format=3 uid="uid://n417ulkok0xv"]
 
 [ext_resource type="Script" uid="uid://bq6p8atu7x0hc" path="res://scripts/other/level.gd" id="1_w8frs"]
+[ext_resource type="PackedScene" uid="uid://bqo5wjep7h80q" path="res://scenes/hand.tscn" id="2_w7c3h"]
+[ext_resource type="FontFile" uid="uid://co45erws16hd7" path="res://styles/DigitalPixelV124-Regular.otf" id="3_klq6b"]
+[ext_resource type="StyleBox" uid="uid://csluikd48ncxu" path="res://styles/button_shrink_with_padding.tres" id="3_ppgk2"]
+[ext_resource type="StyleBox" uid="uid://c2l5lxiiuxjda" path="res://styles/button_shrink_with_padding_hover.tres" id="4_2r41h"]
+[ext_resource type="StyleBox" uid="uid://dp7ny512jagrj" path="res://styles/button_shrink_with_padding_disable.tres" id="5_klq6b"]
+[ext_resource type="PackedScene" uid="uid://cjy655g4f67j5" path="res://scenes/enemy.tscn" id="6_2r41h"]
 
 [node name="Level" type="Node2D"]
 script = ExtResource("1_w8frs")
+
+[node name="Hand" parent="." instance=ExtResource("2_w7c3h")]
+unique_name_in_owner = true
+position = Vector2(480, 450)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="end_turn_button" type="Button" parent="UI" groups=["end_turn_button"]]
+unique_name_in_owner = true
+offset_left = 788.0
+offset_top = 468.0
+offset_right = 939.0
+offset_bottom = 521.0
+focus_mode = 0
+theme_override_colors/font_color = Color(0.87058824, 0.61960787, 0.25490198, 1)
+theme_override_colors/font_focus_color = Color(0.87058824, 0.61960787, 0.25490198, 1)
+theme_override_colors/font_pressed_color = Color(0.87058824, 0.61960787, 0.25490198, 1)
+theme_override_colors/font_hover_color = Color(0.87058824, 0.61960787, 0.25490198, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.87058824, 0.61960787, 0.25490198, 1)
+theme_override_fonts/font = ExtResource("3_klq6b")
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = ExtResource("3_ppgk2")
+theme_override_styles/pressed = ExtResource("4_2r41h")
+theme_override_styles/hover = ExtResource("4_2r41h")
+theme_override_styles/hover_pressed = ExtResource("4_2r41h")
+theme_override_styles/disabled = ExtResource("5_klq6b")
+text = "конец хода"
+
+[node name="Enemy" parent="." instance=ExtResource("6_2r41h")]
+position = Vector2(489, 178)

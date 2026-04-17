@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Intent" load_steps=3 format=3 uid="uid://bsluvq3af1v3y"]
+
+[ext_resource type="Texture2D" uid="uid://bxgpr6o0m4o8c" path="res://img/defend_intent.png" id="1_okkhj"]
+[ext_resource type="Script" uid="uid://bkv1dvbk3bkej" path="res://resources/res_scripts/intent.gd" id="1_s1msd"]
+
+[resource]
+script = ExtResource("1_s1msd")
+intent_type = 1
+icon = ExtResource("1_okkhj")
+title = "Защита"
+description = "Враг собирается защищаться."
+metadata/_custom_type_script = "uid://bkv1dvbk3bkej"

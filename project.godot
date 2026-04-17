@@ -22,14 +22,21 @@ SoundManager="*res://scripts/global/sound_manager.gd"
 PlayerManager="*res://scripts/global/player_manager.gd"
 GameManager="*res://scripts/global/game_manager.gd"
 EntityManager="*res://scripts/global/entity_manager.gd"
+TooltipManager="*res://scripts/global/tooltip_manager.gd"
+BattleManager="*res://scripts/global/battle_manager.gd"
 
 [display]
 
-window/size/viewport_width=1920
-window/size/viewport_height=1080
+window/size/viewport_width=960
+window/size/viewport_height=540
 window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/scale_mode="integer"
+
+[global_group]
+
+enemies=""
+end_turn_button=""
 
 [input]
 

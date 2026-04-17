@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Intent" load_steps=3 format=3 uid="uid://2j86cdndkwyx"]
+
+[ext_resource type="Script" uid="uid://bkv1dvbk3bkej" path="res://resources/res_scripts/intent.gd" id="1_1yhbr"]
+[ext_resource type="Texture2D" uid="uid://vehp4h6fduhi" path="res://img/attack_intent.png" id="1_30yfk"]
+
+[resource]
+script = ExtResource("1_1yhbr")
+icon = ExtResource("1_30yfk")
+metadata/_custom_type_script = "uid://bkv1dvbk3bkej"

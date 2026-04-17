@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CardData" load_steps=2 format=3 uid="uid://bu0wgh1odxowv"]
+
+[ext_resource type="Script" uid="uid://cgys1n3v6pttk" path="res://resources/res_scripts/card_data.gd" id="1_1q5pp"]
+
+[resource]
+script = ExtResource("1_1q5pp")
+title = "Удар"
+description = "Наносит 6 урона по черепушке врага"
+damage = 6
+card_target_type = 1
+metadata/_custom_type_script = "uid://cgys1n3v6pttk"
